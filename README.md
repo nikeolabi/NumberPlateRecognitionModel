@@ -1,5 +1,22 @@
 # Automatic Number Plate Detection and Recognition
 
+🚗 **Number Plate Recognition System**
+
+An intelligent computer vision solution that automatically detects and recognizes license plates from vehicle images. Built with TensorFlow Object Detection API (SSD MobileNet v2) for plate detection and EasyOCR for character recognition.
+
+🔧 **Key Features:**
+• Automatic license plate detection in images
+• Character and digit recognition from detected plates  
+• Pre-trained model ready for immediate use
+• Demo images included for testing
+• Compatible with USA and India license plate formats
+
+🛠️ **Tech Stack:** Python • TensorFlow • OpenCV • EasyOCR • Jupyter Notebooks
+
+📊 **Model:** SSD MobileNet v2 FPNLite 320x320 trained on 692 vehicle images
+
+**Topics:** `computer-vision` `license-plate-recognition` `tensorflow` `object-detection` `ocr` `machine-learning` `deep-learning` `opencv` `python` `ssd-mobilenet` `easyocr` `automatic-number-plate-recognition` `anpr`
+
 ## Description
 This project consists of two main components: number plate **detection** and **character/number recognition** using different AI models. It aims to localize license plates in vehicle images and extract the textual content from them.
 
@@ -41,3 +58,11 @@ When making IMPORTS in `PlateDetection.py` an error will appear:
 - It was trained on a small dataset (692 car images).
 - The dataset primarily represents license plates from the USA and India (sourced from Kaggle).
 - Thus, number plates from other counties are not easily detected by the trained SSD model.
+
+## Credits & Acknowledgments
+🎥 **Tutorial Reference:**  
+This project was developed following the excellent tutorial by **Nicholas Renotte**:  
+["Real Time Number Plate Detection using TensorFlow | Computer Vision | Deep Learning Tutorial"](https://www.youtube.com/watch?v=0-4p_QgrdbE&t=457s)
+
+Special thanks to Nicholas Renotte for providing comprehensive guidance on implementing number plate detection using TensorFlow Object Detection API.
+
