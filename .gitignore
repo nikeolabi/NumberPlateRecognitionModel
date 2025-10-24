@@ -3,3 +3,37 @@
 .ipynb_checkpoints
 /tensorFlowEnv
 .tensorFlowEnv
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.sqlite
+*.log
+*.tmp
+
+# --- IPython / Jupyter ---
+.ipython/
+.jupyter/
+.ipynb_checkpoints/
+
+# --- Virtual environments ---
+venv/
+.env/
+env/
+*.egg-info/
+
+# --- Docker ---
+docker-data/
+docker_logs/
+*.pid
+*.sock
+/var/lib/docker/
+*.db
+
+# --- System & editor files ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
